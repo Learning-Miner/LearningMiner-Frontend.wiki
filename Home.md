@@ -6,20 +6,22 @@ In LearningMiner there are two possible roles: Student and Teacher. Depending on
 
 ### Shared 
 This functionality can be performed by users with any rol
-* Concept map editing
-* Visualize group maps
+* [Edit concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-Concept-map)
+* [Visualize group maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-group-maps)
+* [Visualize group report](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-group-report)
 
 ### Student
 This functionality can be performed by users with Student rol
-* List activities 
-* Visualize individual report
+* [List activities as a student](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-student)
+* [Visualize individual report as a student](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-individual-student)
 
 ### Teacher
 This functionality can be performed by users with Teacher rol
-* Create activity
-* Edit activity data
-* Edit keywords
-* Edit base concept map
-* Close activity
-* Visualize individual report
-* Visualize group report
+* [Create activity](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Create-activity)
+* [Edit activity data](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-activity-data)
+* [Edit keywords](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-keywords)
+* [Edit base concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
+* [List activities as a teacher](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher)
+* [Close activity](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Close-activity)
+* [Visualize individual as a teacher report](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-individual-report-teacher)
+
