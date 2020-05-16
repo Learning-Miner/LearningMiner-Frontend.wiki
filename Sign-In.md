@@ -7,14 +7,15 @@ After clicking there, user will be redirected to the sign in form.
 User has to provide the following data:
 * Name
 * Lastname
-* Email: This will be used to login
-* Password: This will be used to login
+* Email: This will be used to [login](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Login)
+* Password: This will be used to [login](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Login)
 * Rol: Options available are Teacher and Student
+
 Once user has filled all the fields in the form, must click the sign in botton.
 
 ![Sign In](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/sign-in.png)
 
-After that user will be redirected to the main page corresponding to its chosen rol.
+After that user will be redirected to the list activities page corresponding to its chosen rol.
 
 Return to users manual [Home](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki)
 
