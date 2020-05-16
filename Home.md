@@ -24,5 +24,5 @@ This functionality can be performed by users with Teacher rol
 * [Edit base concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
 * [List activities as a teacher](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher)
 * [Close activity](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Close-activity)
-* [Visualize individual as a teacher report](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-individual-report-teacher)
+* [Visualize individual report as a teacher](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-individual-report-teacher)
 
