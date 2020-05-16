@@ -23,5 +23,3 @@ Return to users manual [Home](https://github.com/Learning-Miner/LearningMiner-Fr
 Go to [edit keywords](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-keywords)
 
 Go to [edit base concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
-
-Go to [edit activity data](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-activity-data)
