@@ -20,7 +20,6 @@ This functionality can be performed by users with Student rol
 ### Teacher
 This functionality can be performed by users with Teacher rol
 * [Create activity](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Create-activity)
-* [Edit activity data](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-activity-data)
 * [Edit keywords](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-keywords)
 * [Edit base concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
 * [List activities as a teacher](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher)
