@@ -5,8 +5,8 @@ To log-in to LearningMiner user will access the [main page](https://learning-min
 
 After clicking there, user will be redirected to the sign in form.
 User has to provide the following data:
-* Email: The one used to sign in
-* Password: The one used to sign in
+* Email: The one used to [sign in](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Sign-In)
+* Password: The one used to [sign in](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Sign-In)
 
 Once user has filled all the fields in the form, must click the login botton.
 
