@@ -6,11 +6,11 @@ In LearningMiner there are two possible roles: Student and Teacher. Depending on
 
 ### Shared 
 This functionality can be performed by users with any rol
+* [Sign up](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Sign-up)
+* [Login](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Login)
 * [Edit concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-Concept-map)
 * [Visualize group maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-group-maps)
 * [Visualize group report](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Visualize-group-report)
-* [Sign up](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Sign-up)
-* [Login](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Login)
 
 ### Student
 This functionality can be performed by users with Student rol
