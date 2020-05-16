@@ -1,7 +1,7 @@
 # Sign In
 To sign in to LearningMiner user will access the [main page](https://learning-miner.web.app) and click the sign in button 
 
-![Main Page](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/main-page.png)
+
 
 After clicking there, user will be redirected to the sign in form.
 User has to provide the following data:
@@ -12,7 +12,7 @@ User has to provide the following data:
 * Rol: Options available are Teacher and Student
 Once user has filled all the fields in the form, must click the sign in botton.
 
-![Sign In](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/sign-in.png) 
+
 
 After that user will be redirected to the main page corresponding to its chosen rol.
 
