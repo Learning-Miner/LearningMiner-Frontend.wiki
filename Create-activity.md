@@ -2,7 +2,7 @@
 
 In this page a Teacher will be able to create an activity. In LearningMiner, activities are the way of letting the students know they have a text to read and a concept map to create. 
 
-An activity is create by filling the create activity form showed later. Only Teachers can create an activity.
+An activity is created by filling the create activity form showed later. Only Teachers can create an activity.
 The required fields to create an activity are:
 * Title: This is the title of the text which the students will be required to read.
 * Author: The author of the text which the students will be required to read.
