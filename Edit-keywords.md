@@ -15,7 +15,7 @@ To add a keyword to the list the the Teacher must write the word in the text fie
 After that the added word will appear in the list.
 ![AddKW-2](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/AddKW-2.png)
 
-To remove a keyword from the list the Teacher must click the Remove button right next to the word desired to remove. Let´s remove the "previous data" keyword.
+To remove a keyword from the list the Teacher must click the Remove button right next to the word desired to remove. Let´s remove the "training data" keyword.
 
 ![1-rem-kw](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/1-rem-kw.png)
 
