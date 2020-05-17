@@ -11,9 +11,9 @@ The teacher has to click the activity details button to be redirect to the page.
 ![Act Details](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/act-details.png)
 
 To add a keyword to the list the the Teacher must write the word in the text field and click the Add button.
-Image
+![AddKW-1](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/AddKW-1.png)
 After that the added word will appear in the list.
-Image
+![AddKW-2](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/AddKW-2.png)
 
 To remove a keyword from the list the Teacher must click the Remove button right next to the word desired to remove. Let´s remove the "previous data" keyword.
 
