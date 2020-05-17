@@ -1,6 +1,6 @@
 # Edit keywords
 
-To edit the keywords list of an activity, the Teacher has to select the see ongoing activities option from its [list activities page](). After selecting that option the Teacher will be displayed the list of ongoing activities he has previously created and that haven been closed.
+To edit the keywords list of an activity, the Teacher has to select the see ongoing activities option from its [list activities page](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher). After selecting that option the Teacher will be displayed the list of ongoing activities he has previously created and that haven been closed.
 
 ![Ongoing Acts](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/on-going-teacher.png)
 
