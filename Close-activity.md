@@ -2,7 +2,7 @@
 
 To close an activity, the Teacher should select the see ongoing activities option from its [list activities page](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher). After selecting that option the Teacher will be displayed the list of ongoing activities he has previously created and that haven been closed.
 
-![Ongoing Acts](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/on-going-teacher.png)
+![Ongoing Acts](https://raw.githubusercontent.com/Learning-Miner/Learning-Miner-Manual/master/ongoing-acts.png)
 
 Each activity title has two buttons right next to it. The activity details button, which will redirect to the page where the keyword list and [base concept map] are editable, and the [close activity] button to close the activity.
 
