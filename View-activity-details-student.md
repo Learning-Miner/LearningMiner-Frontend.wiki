@@ -10,4 +10,6 @@ After that, the student will see the activity details, like this:
 
 Return to home users [manual](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki)
 
-Back to [to-do maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/To-Do-maps)
+Go to [to-do maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/To-Do-maps)
+
+Go to [editing maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Doing-Maps)
