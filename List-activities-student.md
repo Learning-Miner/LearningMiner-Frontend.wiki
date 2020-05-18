@@ -6,7 +6,7 @@ At the left, there will be some recommendations to make a good concept map. Also
 
 At the right, there are three buttons, and also, there will be a list with the activities corresponding to the buttons. So the buttons will be:
 
-* To-do maps: which redirects the student to the list of [TO DO maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/To-Do-maps), it means, the maps tha the student have not start yet.
+* To-do maps: which redirects the student to the list of [to-do maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/To-Do-maps), it means, the maps tha the student have not start yet.
 * Doing maps: which redirects the Student to a list of [editing maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Doing-Maps).
 * Done maps: which redirects the Student to a list of [done maps](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Done-maps) where he can see different reports.
 
