@@ -18,7 +18,7 @@ Return to users manual [Home](https://github.com/Learning-Miner/LearningMiner-Fr
 
 Go to [edit keywords](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-keywords)
 
-Go to [edit concept base map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
+Go to [edit base concept map](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/Edit-base-concept-map)
 
 Go to [list activities as a teacher](https://github.com/Learning-Miner/LearningMiner-Frontend/wiki/List-activities-teacher)
 
