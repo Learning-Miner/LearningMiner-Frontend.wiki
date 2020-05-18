@@ -1,0 +1,1 @@
+# View activity details student
